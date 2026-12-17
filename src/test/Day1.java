@@ -45,11 +45,12 @@ public class Day1 {
 		System.out.println("HelloWorld");
 	}
 
-	public void demoTester() {
-		System.out.println("Tester");
-	}
-
 	public void demoTesting() {
 		System.out.println("Testing");
 	}
+
+	public void developmentTeam() {
+		System.out.println("Team");
+	}
+
 }
