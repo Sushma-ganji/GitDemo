@@ -44,4 +44,12 @@ public class Day1 {
 	public void demo2() {
 		System.out.println("HelloWorld");
 	}
+
+	public void demoTester() {
+		System.out.println("Tester");
+	}
+
+	public void demoTesting() {
+		System.out.println("Testing");
+	}
 }
